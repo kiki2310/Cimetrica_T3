@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\acceso\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\acceso\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Acceso\\login.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Acceso\\login.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T05:42:53.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T05:42:48.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\AccesoController.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Acceso\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\AccesoController.cs",
+              "RelativeToolTip": "Cimetrica\\Views\\Acceso\\AccesoController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T05:42:39.113Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

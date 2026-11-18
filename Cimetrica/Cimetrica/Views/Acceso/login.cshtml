@@ -1,0 +1,93 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cimétrica - Iniciar Sesión</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/login.css" />
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <!-- panel izquierdo-->
+        <div class="brand-panel">
+            <div class="brand-header">
+                <div class="logo-box">C</div>
+                <span class="brand-title">Cimétrica</span>
+            </div>
+
+            <div class="brand-body">
+                <h2>Gestión integral de materiales y agregados para la construcción.</h2>
+                <p>Control operativo en tiempo real para inventarios, despacho de pedidos, logística de obras y administración financiera.</p>
+
+                <div class="module-pills">
+                    <div class="pill"><span>1.</span> Inventarios</div>
+                    <div class="pill"><span>2.</span> Pedidos</div>
+                    <div class="pill"><span>3.</span> Finanzas</div>
+                    <div class="pill"><span>4.</span> Clientes (CRM)</div>
+                </div>
+            </div>
+
+            <div class="brand-footer">
+                <span>Planta Norte</span>
+                <span>v0.1</span>
+            </div>
+        </div>
+
+        <!--panel derecho: CU-00 Iniciar Sesion -->
+        <div class="form-panel">
+            <div class="form-header">
+                <h1>Iniciar Sesión</h1>
+                <p>Ingresa tus credenciales de empleado para acceder al sistema.</p>
+            </div>
+
+            <!-- slerta de error  -->
+            <div id="errorBox" class="alert-error @(ViewBag.Error != null ? "active" : "")">
+                <span id="errorText">⚠️ @(ViewBag.Error ?? "Credenciales inválidas.")</span>
+            </div>
+
+            <form id="loginForm" asp-controller="Acceso" asp-action="Login" method="post">
+                <div class="form-group">
+                    <label for="usuario">Nombre de usuario</label>
+                    <div class="input-container">
+                        <input type="text" id="usuario" name="usuario" placeholder="Ej. c.martinez o j.perez" autocomplete="username" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <div class="input-container">
+                        <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" />
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" name="recordar" /> Recordar sesión
+                    </label>
+                    <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="btn-login">Ingresar al Sistema</button>
+            </form>
+
+            <div class="roles-hint">
+                <span>Acceso habilitado según rol asignado:</span>
+                <div class="role-badges">
+                    <span class="badge">Administrador</span>
+                    <span class="badge">Vendedor</span>
+                    <span class="badge">Chofer</span>
+                    <span class="badge">Finanzas</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/js/login.js"></script>
+</body>
+</html>
