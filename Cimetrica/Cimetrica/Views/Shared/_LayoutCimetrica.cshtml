@@ -1,0 +1,92 @@
+﻿@using Microsoft.AspNetCore.Http
+@{
+    string rol = Context.Session.GetString("Rol") ?? "";
+    string nombre = Context.Session.GetString("NombreCompleto") ?? "Usuario";
+    string currentController = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cimétrica - @ViewData["Title"]</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/sistema.css" />
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <div class="sidebar-brand">
+                <div class="logo-box">C</div>
+                <span>Cimétrica</span>
+            </div>
+
+            <ul class="nav-menu">
+                @* Dashboard: Solo Admin y Finanzas *@
+                @if (rol == "Admin" || rol == "Finanzas")
+                {
+                    <li>
+                        <a asp-controller="Dashboard" asp-action="Index" class="nav-link @(currentController == "Dashboard" ? "active" : "")">
+                            Dashboard
+                        </a>
+                    </li>
+                }
+
+                @* Inventarios: Solo Admin y Vendedor *@
+                @if (rol == "Admin" || rol == "Vendedor")
+                {
+                    <li>
+                        <a asp-controller="Inventarios" asp-action="Index" class="nav-link @(currentController == "Inventarios" ? "active" : "")">
+                            1. Inventarios
+                        </a>
+                    </li>
+                }
+
+                @* Pedidos: Todos los roles (Admin, Finanzas, Vendedor, Chofer) *@
+                @if (rol == "Admin" || rol == "Finanzas" || rol == "Vendedor" || rol == "Chofer")
+                {
+                    <li>
+                        <a asp-controller="Pedidos" asp-action="Index" class="nav-link @(currentController == "Pedidos" ? "active" : "")">
+                            2. Pedidos
+                        </a>
+                    </li>
+                }
+
+                @* Finanzas: Solo Admin y Finanzas *@
+                @if (rol == "Admin" || rol == "Finanzas")
+                {
+                    <li>
+                        <a asp-controller="Finanzas" asp-action="Index" class="nav-link @(currentController == "Finanzas" ? "active" : "")">
+                            3. Finanzas
+                        </a>
+                    </li>
+                }
+
+                @* Clientes: Solo Admin y Vendedor *@
+                @if (rol == "Admin" || rol == "Vendedor")
+                {
+                    <li>
+                        <a asp-controller="Clientes" asp-action="Index" class="nav-link @(currentController == "Clientes" ? "active" : "")">
+                            4. Clientes (CRM)
+                        </a>
+                    </li>
+                }
+            </ul>
+        </div>
+
+        <div class="user-footer">
+            <div class="user-info">
+                <div class="user-name">@nombre</div>
+                <div class="user-role">Rol: @rol</div>
+            </div>
+            <a asp-controller="Acceso" asp-action="CerrarSesion" class="btn-logout">Cerrar Sesión</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        @RenderBody()
+    </main>
+
+</body>
+</html>

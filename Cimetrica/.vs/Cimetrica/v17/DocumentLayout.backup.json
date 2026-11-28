@@ -3,16 +3,64 @@
   "WorkspaceRootPath": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\cimetrica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\cimetrica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\finanzas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\finanzas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\pedidos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\pedidos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\acceso\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\acceso\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\controllers\\finanzascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\controllers\\finanzascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\models\\movfinanciero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\models\\movfinanciero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\shared\\_layoutcimetrica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\shared\\_layoutcimetrica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\wwwroot\\css\\sistema.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\wwwroot\\css\\sistema.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|c:\\users\\pablo ruelas\\documents\\github\\cimetrica_t3\\cimetrica\\cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFBB5A85-EDBB-415C-851A-2F2E15F6F99A}|Cimetrica\\Cimetrica.csproj|solutionrelative:cimetrica\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,19 +75,84 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
-              "RelativeDocumentMoniker": "Cimetrica\\Views\\Acceso\\login.cshtml",
-              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
-              "RelativeToolTip": "Cimetrica\\Views\\Acceso\\login.cshtml",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T05:42:53.751Z",
+              "Title": "Cimetrica",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Cimetrica.csproj",
+              "RelativeDocumentMoniker": "Cimetrica\\Cimetrica.csproj",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Cimetrica.csproj",
+              "RelativeToolTip": "Cimetrica\\Cimetrica.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T00:09:25.476Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Finanzas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Finanzas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Finanzas\\Index.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Finanzas\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T00:02:24.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovFinanciero.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Models\\MovFinanciero.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Models\\MovFinanciero.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Models\\MovFinanciero.cs",
+              "RelativeToolTip": "Cimetrica\\Models\\MovFinanciero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T00:00:46.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Pedidos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Pedidos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Pedidos\\Index.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Pedidos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T23:59:54.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "Cimetrica\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:59:22.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Cimetrica\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:57:21.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Cimetrica\\Views\\Home\\Index.cshtml",
@@ -52,15 +165,106 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T23:58:38.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AccesoController.cs",
-              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\AccesoController.cs",
-              "RelativeDocumentMoniker": "Cimetrica\\Views\\Acceso\\AccesoController.cs",
-              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\AccesoController.cs",
-              "RelativeToolTip": "Cimetrica\\Views\\Acceso\\AccesoController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "Cimetrica\\Controllers\\AccesoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAlwBgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-18T05:42:39.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinanzasController.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\FinanzasController.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Controllers\\FinanzasController.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Controllers\\FinanzasController.cs",
+              "RelativeToolTip": "Cimetrica\\Controllers\\FinanzasController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAuwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T00:01:14.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_LayoutCimetrica.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Shared\\_LayoutCimetrica.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Shared\\_LayoutCimetrica.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Shared\\_LayoutCimetrica.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Shared\\_LayoutCimetrica.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T23:55:20.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "sistema.css",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\wwwroot\\css\\sistema.css",
+              "RelativeDocumentMoniker": "Cimetrica\\wwwroot\\css\\sistema.css",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\wwwroot\\css\\sistema.css",
+              "RelativeToolTip": "Cimetrica\\wwwroot\\css\\sistema.css",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAQwBQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-27T23:53:53.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Program.cs",
+              "RelativeDocumentMoniker": "Cimetrica\\Program.cs",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Program.cs",
+              "RelativeToolTip": "Cimetrica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:48:16.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\appsettings.json",
+              "RelativeDocumentMoniker": "Cimetrica\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\appsettings.json",
+              "RelativeToolTip": "Cimetrica\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-27T23:44:09.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
+              "RelativeDocumentMoniker": "Cimetrica\\Views\\Acceso\\login.cshtml",
+              "ToolTip": "C:\\Users\\Pablo Ruelas\\Documents\\GitHub\\Cimetrica_T3\\Cimetrica\\Cimetrica\\Views\\Acceso\\login.cshtml",
+              "RelativeToolTip": "Cimetrica\\Views\\Acceso\\login.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-18T05:42:53.751Z",
               "EditorCaption": ""
             }
           ]

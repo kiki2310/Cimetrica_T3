@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cimetrica")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b38f25892aff889da92c3d393136aa01bbd3fcc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cimetrica")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cimetrica")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -24,6 +24,14 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjZXNvXGxvZ2luLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Finanzas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW56YXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -32,8 +40,16 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Pedidos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGVkaWRvc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Shared/_LayoutCimetrica.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRDaW1ldHJpY2EuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Pablo Ruelas/Documents/GitHub/Cimetrica_T3/Cimetrica/Cimetrica/Views/Shared/_ValidationScriptsPartial.cshtml]
