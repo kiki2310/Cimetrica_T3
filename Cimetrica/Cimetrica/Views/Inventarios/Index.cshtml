@@ -1,0 +1,194 @@
+@model List<Cimetrica.Models.Material>
+@using System.Globalization
+@{
+    Layout = "~/Views/Shared/_LayoutCimetrica.cshtml";
+    ViewData["Title"] = "Inventarios";
+    bool esAdmin = ViewBag.EsAdmin == true;
+    int criticos = Model.Count(m => m.Estado == "Crítico");
+}
+
+<div class="page-header">
+    <h1>Inventarios</h1>
+    <p>Stock actual de materiales y agregados.@(esAdmin ? " Registra productos nuevos y entradas de material." : " Vista de solo consulta.")</p>
+</div>
+
+@if (TempData["Exito"] != null)
+{
+    <div class="alert alert-success">@TempData["Exito"]</div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+@if (criticos > 0)
+{
+    <div class="alert alert-danger">Hay @criticos material(es) por debajo del stock mínimo.</div>
+}
+
+@if (esAdmin)
+{
+    <!-- Punto 9: entrada de material -->
+    <div class="card">
+        <h2>Registrar Entrada de Material</h2>
+        <form asp-controller="Inventarios" asp-action="RegistrarEntrada" method="post" class="form-grid" id="formEntrada">
+            <div class="form-group">
+                <label for="idMaterial">Material</label>
+                <select id="idMaterial" name="idMaterial" class="form-control" required>
+                    <option value="">Selecciona un material...</option>
+                    @foreach (var m in Model)
+                    {
+                        <option value="@m.IdMaterial"
+                                data-stock="@m.StockActual.ToString(CultureInfo.InvariantCulture)"
+                                data-unidad="@m.UnidadMedida">
+                            @m.Nombre (@m.StockActual.ToString("N2") @m.UnidadMedida)
+                        </option>
+                    }
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cantidad">Cantidad a ingresar</label>
+                <input type="number" id="cantidad" name="cantidad" class="form-control" step="0.01" min="0.01" placeholder="Ej. 25" required />
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn-primary" style="width: 100%;">+ Sumar al Stock</button>
+            </div>
+        </form>
+        <p class="hint" id="previewStock">Selecciona un material y una cantidad para ver el stock resultante.</p>
+    </div>
+
+    <!-- Punto 7: registrar nuevo producto -->
+    <div class="card">
+        <h2>Registrar Nuevo Producto</h2>
+        <form asp-controller="Inventarios" asp-action="RegistrarProducto" method="post" class="form-grid">
+            <div class="form-group" style="grid-column: span 2;">
+                <label for="nombre">Nombre del producto</label>
+                <input type="text" id="nombre" name="nombre" class="form-control" maxlength="100" placeholder="Ej. Grava 1/2&quot;" required />
+            </div>
+
+            <div class="form-group">
+                <label for="categoriaProd">Categoría</label>
+                <select id="categoriaProd" name="categoria" class="form-control" required>
+                    <option value="">Selecciona...</option>
+                    <option value="Áridos">Áridos</option>
+                    <option value="Triturados">Triturados</option>
+                    <option value="Mezclas">Mezclas</option>
+                    <option value="Cementantes">Cementantes</option>
+                    <option value="Otros">Otros</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="unidadMedida">Unidad de medida</label>
+                <select id="unidadMedida" name="unidadMedida" class="form-control" required>
+                    <option value="">Selecciona...</option>
+                    <option value="m3">m³ (metro cúbico)</option>
+                    <option value="Ton">Ton (tonelada)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="precioUnitario">Precio unitario ($ MXN)</label>
+                <input type="number" id="precioUnitario" name="precioUnitario" class="form-control" step="0.01" min="0.01" placeholder="Ej. 350.00" required />
+            </div>
+
+            <div class="form-group">
+                <label for="stockMinimo">Stock mínimo</label>
+                <input type="number" id="stockMinimo" name="stockMinimo" class="form-control" step="0.01" min="0" placeholder="Ej. 20" required />
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn-primary" style="width: 100%;">+ Guardar Producto</button>
+            </div>
+        </form>
+        <p class="hint">El producto se crea con stock en 0. Usa "Registrar Entrada de Material" para cargar existencias.</p>
+    </div>
+}
+
+<!-- Punto 8: tabla principal de inventario -->
+<div class="card">
+    <h2>Inventario Actual</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Material</th>
+                <th>Categoría</th>
+                <th class="text-right">Precio unitario</th>
+                <th class="text-right">Stock actual</th>
+                <th class="text-right">Stock mínimo</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="6" style="text-align: center; color: #64748B;">No hay materiales registrados.</td>
+                </tr>
+            }
+            else
+            {
+                foreach (var m in Model)
+                {
+                    string claseEstado = m.Estado switch
+                    {
+                        "Crítico" => "estado-critico",
+                        "Medio" => "estado-medio",
+                        _ => "estado-optimo"
+                    };
+                    <tr>
+                        <td><strong>@m.Nombre</strong></td>
+                        <td>@m.Categoria</td>
+                        <td class="text-right">$@m.PrecioUnitario.ToString("N2") / @m.UnidadMedida</td>
+                        <td class="text-right" style="font-weight: 600;">@m.StockActual.ToString("N2") @m.UnidadMedida</td>
+                        <td class="text-right">@m.StockMinimo.ToString("N2") @m.UnidadMedida</td>
+                        <td><span class="badge-estado @claseEstado">@m.Estado</span></td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+    <p class="hint">Crítico: debajo del stock mínimo · Medio: hasta 1.5× el mínimo · Óptimo: arriba de 1.5× el mínimo.</p>
+</div>
+
+@if (esAdmin)
+{
+    <script>
+        // Vista previa en tiempo real del stock resultante (Punto 9)
+        (function () {
+            const select = document.getElementById("idMaterial");
+            const cantidad = document.getElementById("cantidad");
+            const preview = document.getElementById("previewStock");
+
+            function actualizar() {
+                const opt = select.options[select.selectedIndex];
+                const cant = parseFloat(cantidad.value);
+                if (!opt || !opt.value) {
+                    preview.textContent = "Selecciona un material y una cantidad para ver el stock resultante.";
+                    preview.style.color = "";
+                    return;
+                }
+                const stock = parseFloat(opt.dataset.stock);
+                const unidad = opt.dataset.unidad;
+                const fmt = n => n.toLocaleString("es-MX", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+                if (isNaN(cant)) {
+                    preview.textContent = `Stock actual: ${fmt(stock)} ${unidad}.`;
+                    preview.style.color = "";
+                } else if (cant <= 0) {
+                    preview.textContent = "La cantidad debe ser mayor a 0.";
+                    preview.style.color = "#DC2626";
+                } else {
+                    preview.textContent = `Stock actual: ${fmt(stock)} ${unidad} → después de la entrada: ${fmt(stock + cant)} ${unidad}.`;
+                    preview.style.color = "#166534";
+                }
+            }
+
+            select.addEventListener("change", actualizar);
+            cantidad.addEventListener("input", actualizar);
+        })();
+    </script>
+}

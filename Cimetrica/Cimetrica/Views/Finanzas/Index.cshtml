@@ -2,11 +2,34 @@
 @{
     Layout = "~/Views/Shared/_LayoutCimetrica.cshtml";
     ViewData["Title"] = "Administración Financiera";
+
+    // Punto 6: resumen financiero calculado automáticamente a partir del historial
+    decimal totalIngresos = Model.Where(m => m.Tipo == "Ingreso").Sum(m => m.Monto);
+    decimal totalEgresos = Model.Where(m => m.Tipo == "Egreso").Sum(m => m.Monto);
+    decimal balanceNeto = totalIngresos - totalEgresos;
 }
 
 <div class="page-header">
     <h1>Administración Financiera</h1>
     <p>Registro de egresos operativos e historial de movimientos (ingresos y gastos).</p>
+</div>
+
+<!-- tarjetas superiores de resumen financiero -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <span class="stat-label">Total Ingresos</span>
+        <span class="stat-value" style="color: #166534;">$@totalIngresos.ToString("N2")</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-label">Total Egresos</span>
+        <span class="stat-value" style="color: #DC2626;">$@totalEgresos.ToString("N2")</span>
+    </div>
+    <div class="stat-card stat-card-dark">
+        <span class="stat-label">Balance Neto</span>
+        <span class="stat-value" style="color: @(balanceNeto >= 0 ? "#4ADE80" : "#F87171");">
+            @(balanceNeto < 0 ? "-" : "")$@Math.Abs(balanceNeto).ToString("N2")
+        </span>
+    </div>
 </div>
 
 @if (TempData["Exito"] != null)
