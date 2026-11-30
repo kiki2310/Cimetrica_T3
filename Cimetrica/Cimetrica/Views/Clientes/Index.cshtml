@@ -1,0 +1,108 @@
+﻿@model List<Cimetrica.Models.Cliente>
+@{
+    Layout = "~/Views/Shared/_LayoutCimetrica.cshtml";
+    ViewData["Title"] = "Clientes (CRM)";
+}
+
+<div class="page-header">
+    <h1>Directorio de Clientes y Obras (CRM)</h1>
+    <p>Registro de clientes, datos de facturación y ubicación de entrega en obra.</p>
+</div>
+
+@if (TempData["Exito"] != null)
+{
+    <div class="alert alert-success">✅ @TempData["Exito"]</div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">⚠️ @TempData["Error"]</div>
+}
+
+<!-- Puntos 11 y 13: Formulario de alta de clientes + Dirección de obra -->
+<div class="card">
+    <h2>Registrar Nuevo Cliente</h2>
+    <form asp-controller="Clientes" asp-action="Registrar" method="post" class="form-grid">
+        <div class="form-group" style="grid-column: span 2;">
+            <label for="nombreRazonSocial">Nombre completo o Razón Social</label>
+            <input type="text" id="nombreRazonSocial" name="nombreRazonSocial" class="form-control" placeholder="Ej. Constructora del Pacífico S.A. de C.V." required />
+        </div>
+
+        <div class="form-group">
+            <label for="rfc">RFC</label>
+            <input type="text" id="rfc" name="rfc" class="form-control" maxlength="13" style="text-transform: uppercase;" placeholder="Ej. CPA950812HD4" required />
+        </div>
+
+        <div class="form-group">
+            <label for="telefono">Teléfono de contacto</label>
+            <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="Ej. 6681234567" required />
+        </div>
+
+        <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" class="form-control" placeholder="Ej. compras@constructora.com" required />
+        </div>
+
+        <div class="form-group" style="grid-column: span 2;">
+            <label for="direccionObra">Dirección de obra (Punto de entrega)</label>
+            <input type="text" id="direccionObra" name="direccionObra" class="form-control" placeholder="Ej. Blvd. Rosales #1420, Col. Centro, Zona de Carga Norte" required />
+        </div>
+
+        <div class="form-group">
+            <button type="submit" class="btn-primary" style="width: 100%;">+ Guardar Cliente</button>
+        </div>
+    </form>
+</div>
+
+<!-- Punto 12 y 13: Listado de clientes con barra de búsqueda por Nombre o RFC -->
+<div class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+        <h2 style="margin-bottom: 0;">Clientes Registrados (@Model.Count)</h2>
+
+        <form asp-controller="Clientes" asp-action="Index" method="get" style="display: flex; gap: 8px; flex: 1; max-width: 440px;">
+            <input type="text" name="buscar" value="@ViewBag.Buscar" class="form-control" placeholder="Buscar por Nombre, Razón Social o RFC..." />
+            <button type="submit" class="btn-primary">Buscar</button>
+            @if (!string.IsNullOrWhiteSpace(ViewBag.Buscar))
+            {
+                <a asp-controller="Clientes" asp-action="Index" class="btn-primary" style="background-color: #64748B; text-decoration: none; display: flex; align-items: center;">Limpiar</a>
+            }
+        </form>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre / Razón Social</th>
+                <th>RFC</th>
+                <th>Teléfono</th>
+                <th>Correo</th>
+                <th>Dirección de Obra</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="5" style="text-align: center; color: #64748B; padding: 24px;">
+                        @(string.IsNullOrWhiteSpace(ViewBag.Buscar)
+                            ? "No hay clientes registrados todavía."
+                            : $"No se encontraron clientes que coincidan con \"{ViewBag.Buscar}\".")
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var c in Model)
+                {
+                    <tr>
+                        <td><strong>@c.NombreRazonSocial</strong></td>
+                        <td><span style="background: #F1F5F9; padding: 4px 8px; border-radius: 6px; font-family: monospace; font-weight: 600;">@c.RFC</span></td>
+                        <td>@c.Telefono</td>
+                        <td>@c.Correo</td>
+                        <td>📍 @c.DireccionObra</td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>
