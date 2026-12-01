@@ -348,3 +348,41 @@ td {
     color: var(--text-muted);
     margin-top: 6px;
 }
+
+/* Pedidos: botones de acción rápida */
+.acciones-pedido {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-accion {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-entregar {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+    .btn-entregar:hover {
+        background-color: #BBF7D0;
+    }
+
+.btn-cancelar {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+    .btn-cancelar:hover {
+        background-color: #FECACA;
+    }
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

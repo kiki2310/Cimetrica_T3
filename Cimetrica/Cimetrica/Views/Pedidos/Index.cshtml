@@ -1,8 +1,262 @@
-﻿@{
+﻿@model List<Cimetrica.Models.Pedido>
+@using System.Globalization
+@using Cimetrica.Models
+@{
     Layout = "~/Views/Shared/_LayoutCimetrica.cshtml";
     ViewData["Title"] = "Gestión de Pedidos";
+    bool puedeCrear = ViewBag.PuedeCrear == true;
+    bool puedeEntregar = ViewBag.PuedeEntregar == true;
+    bool puedeCancelar = ViewBag.PuedeCancelar == true;
+    var clientes = ViewBag.Clientes as List<Cliente> ?? new List<Cliente>();
+    var materiales = ViewBag.Materiales as List<Material> ?? new List<Material>();
+    var activos = Model.Where(p => p.EstaActivo).ToList();
+    var cerrados = Model.Where(p => !p.EstaActivo).ToList();
 }
+
 <div class="page-header">
     <h1>Gestión de Pedidos</h1>
-    <p>Vista en construcción (Puntos 14 al 16). Observa en el menú izquierdo que solo tienes los permisos de tu rol.</p>
+    <p>
+        @if (puedeCrear)
+        {
+            @:Registra ventas y da seguimiento a los pedidos activos.
+        }
+        else if (puedeEntregar)
+        {
+            @:Marca como entregados los pedidos que ya llevaste a obra.
+        }
+        else
+        {
+            @:Vista de solo consulta.
+        }
+    </p>
 </div>
+
+@if (TempData["Exito"] != null)
+{
+    <div class="alert alert-success">@TempData["Exito"]</div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+@if (puedeCrear)
+{
+    <!-- Puntos 14 y 15: nuevo pedido -->
+    <div class="card">
+        <h2>Nuevo Pedido</h2>
+        @if (clientes.Count == 0 || materiales.Count == 0)
+        {
+            <p class="hint">Necesitas al menos un cliente registrado y un material en inventario para crear pedidos.</p>
+        }
+        else
+        {
+            <form asp-controller="Pedidos" asp-action="Crear" method="post" class="form-grid" id="formPedido">
+                <div class="form-group" style="grid-column: span 2;">
+                    <label for="idCliente">Cliente</label>
+                    <select id="idCliente" name="idCliente" class="form-control" required>
+                        <option value="">Selecciona un cliente...</option>
+                        @foreach (var c in clientes)
+                        {
+                            <option value="@c.IdCliente" data-obra="@c.DireccionObra">@c.NombreRazonSocial (@c.RFC)</option>
+                        }
+                    </select>
+                </div>
+
+                <div class="form-group" style="grid-column: span 2;">
+                    <label for="idMaterial">Material</label>
+                    <select id="idMaterial" name="idMaterial" class="form-control" required>
+                        <option value="">Selecciona un material...</option>
+                        @foreach (var m in materiales)
+                        {
+                            <option value="@m.IdMaterial"
+                                    data-stock="@m.StockActual.ToString(CultureInfo.InvariantCulture)"
+                                    data-precio="@m.PrecioUnitario.ToString(CultureInfo.InvariantCulture)"
+                                    data-unidad="@m.UnidadMedida">
+                                @m.Nombre — $@m.PrecioUnitario.ToString("N2")/@m.UnidadMedida (disp. @m.StockActual.ToString("N2") @m.UnidadMedida)
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cantidad">Cantidad</label>
+                    <input type="number" id="cantidad" name="cantidad" class="form-control" step="0.01" min="0.01" placeholder="Ej. 10" required />
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn-primary" id="btnPedido" style="width: 100%;">Registrar Pedido</button>
+                </div>
+            </form>
+            <p class="hint" id="previewPedido">Selecciona cliente, material y cantidad para ver el total.</p>
+            <p class="hint">Al registrar el pedido se descuenta el material del inventario y la venta se agrega como ingreso en Finanzas.</p>
+        }
+    </div>
+}
+
+<!-- Punto 16: pedidos activos con acciones rápidas -->
+<div class="card">
+    <h2>Pedidos Activos (@activos.Count)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Fecha</th>
+                <th>Cliente / Obra</th>
+                <th>Material</th>
+                <th class="text-right">Cantidad</th>
+                <th class="text-right">Total</th>
+                <th>Estado</th>
+                @if (puedeEntregar || puedeCancelar)
+                {
+                    <th>Acciones</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @if (activos.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" style="text-align: center; color: #64748B;">No hay pedidos activos.</td>
+                </tr>
+            }
+            @foreach (var p in activos)
+            {
+                <tr>
+                    <td>@p.IdPedido</td>
+                    <td>@p.FechaPedido.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>
+                        <strong>@p.Cliente</strong>
+                        <div class="hint" style="margin-top: 2px;">@p.DireccionObra</div>
+                    </td>
+                    <td>@p.Material</td>
+                    <td class="text-right">@p.Cantidad.ToString("N2") @p.UnidadMedida</td>
+                    <td class="text-right" style="font-weight: 600;">$@p.Total.ToString("N2")</td>
+                    <td><span class="badge-estado estado-medio">@p.Estado</span></td>
+                    @if (puedeEntregar || puedeCancelar)
+                    {
+                        <td>
+                            <div class="acciones-pedido">
+                                @if (puedeEntregar)
+                                {
+                                    <form asp-controller="Pedidos" asp-action="CambiarEstado" method="post">
+                                        <input type="hidden" name="idPedido" value="@p.IdPedido" />
+                                        <input type="hidden" name="nuevoEstado" value="Entregado" />
+                                        <button type="submit" class="btn-accion btn-entregar"
+                                                onclick="return confirm('¿Marcar el pedido #@p.IdPedido como entregado?');">
+                                            Entregado
+                                        </button>
+                                    </form>
+                                }
+                                @if (puedeCancelar)
+                                {
+                                    <form asp-controller="Pedidos" asp-action="CambiarEstado" method="post">
+                                        <input type="hidden" name="idPedido" value="@p.IdPedido" />
+                                        <input type="hidden" name="nuevoEstado" value="Cancelado" />
+                                        <button type="submit" class="btn-accion btn-cancelar"
+                                                onclick="return confirm('¿Cancelar el pedido #@p.IdPedido? El material regresará al inventario y se quitará el ingreso.');">
+                                            Cancelar
+                                        </button>
+                                    </form>
+                                }
+                            </div>
+                        </td>
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="card">
+    <h2>Historial de Pedidos</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Material</th>
+                <th class="text-right">Cantidad</th>
+                <th class="text-right">Total</th>
+                <th>Vendedor</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (cerrados.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" style="text-align: center; color: #64748B;">Aún no hay pedidos entregados o cancelados.</td>
+                </tr>
+            }
+            @foreach (var p in cerrados)
+            {
+                <tr>
+                    <td>@p.IdPedido</td>
+                    <td>@p.FechaPedido.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>@p.Cliente</td>
+                    <td>@p.Material</td>
+                    <td class="text-right">@p.Cantidad.ToString("N2") @p.UnidadMedida</td>
+                    <td class="text-right">$@p.Total.ToString("N2")</td>
+                    <td>@p.Vendedor</td>
+                    <td>
+                        <span class="badge-estado @(p.Estado == "Entregado" ? "estado-optimo" : "estado-critico")">@p.Estado</span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <p class="hint">Se muestran los últimos 50 pedidos cerrados.</p>
+</div>
+
+@if (puedeCrear && clientes.Count > 0 && materiales.Count > 0)
+{
+    <script>
+        // Vista previa del total y aviso de stock insuficiente (la validación final la hace el servidor)
+        (function () {
+            const cliente = document.getElementById("idCliente");
+            const material = document.getElementById("idMaterial");
+            const cantidad = document.getElementById("cantidad");
+            const preview = document.getElementById("previewPedido");
+            const boton = document.getElementById("btnPedido");
+            const fmt = n => n.toLocaleString("es-MX", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            function actualizar() {
+                const optM = material.options[material.selectedIndex];
+                const optC = cliente.options[cliente.selectedIndex];
+                const cant = parseFloat(cantidad.value);
+                boton.disabled = false;
+                preview.style.color = "";
+
+                if (!optM || !optM.value || isNaN(cant)) {
+                    preview.textContent = "Selecciona cliente, material y cantidad para ver el total.";
+                    return;
+                }
+
+                const stock = parseFloat(optM.dataset.stock);
+                const precio = parseFloat(optM.dataset.precio);
+                const unidad = optM.dataset.unidad;
+
+                if (cant <= 0) {
+                    preview.textContent = "La cantidad debe ser mayor a 0.";
+                    preview.style.color = "#DC2626";
+                    boton.disabled = true;
+                } else if (cant > stock) {
+                    preview.textContent = `Stock insuficiente: solo hay ${fmt(stock)} ${unidad} disponibles.`;
+                    preview.style.color = "#DC2626";
+                    boton.disabled = true;
+                } else {
+                    const obra = optC && optC.value ? ` · Entrega en: ${optC.dataset.obra}` : "";
+                    preview.textContent = `Total: $${fmt(cant * precio)} · Stock restante: ${fmt(stock - cant)} ${unidad}${obra}`;
+                    preview.style.color = "#166534";
+                }
+            }
+
+            cliente.addEventListener("change", actualizar);
+            material.addEventListener("change", actualizar);
+            cantidad.addEventListener("input", actualizar);
+        })();
+    </script>
+}
